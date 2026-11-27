@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Retro Spotify
 
 Reproductor retro (80s y 90s) con 9 artistas. Diseño hecho con **Tailwind CSS** y JavaScript simple, sin librerías extra.
@@ -31,3 +32,7 @@ retro-spotify/
 - El reproductor es una **simulación** (no hay audio). Para sonido real, puedes añadir una propiedad `archivo` a cada canción y usar un elemento `<audio>` en `player.js`.
 - Para publicar en producción, reemplaza el CDN de Tailwind por su CLI (`npx tailwindcss -i ... -o css/tailwind.css`).
 - Las duraciones de las canciones son aproximadas.
+=======
+# retro-spotify
+musica_retro
+>>>>>>> 223a7e1ef4b8c10875db4d87efaedb494ec34e16
